@@ -11,5 +11,4 @@ services:
       - NVIDIA_DRIVER_CAPABILITIES=all
     volumes:
       - /tmp/.X11-unix:/tmp/.X11-unix  # GUI support
-      - ./src:/root/ws_fast_lio/src    # Optional: live sync with host
     command: bash
